@@ -125,6 +125,12 @@ The application calculates net calories using:
 
 The current dashboard calculates totals across all stored entries.
 
+## Application Screenshots
+
+### Calorie Tracker Dashboard
+
+![Calorie Tracker Dashboard](screenshots/dashboard.png)
+
 ## Future Improvements
 
 - Date-wise calorie tracking
